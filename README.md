@@ -24,11 +24,6 @@ I'm developing as an engineer through hands-on projects: learning concepts when 
 | [**IntiVentory-Android**](https://github.com/BoyidapuMaheshBabu/IntiVentory-Android) | Offline-first household inventory and spending tracker | Core workflows implemented and physically tested; backup/restore remains deferred |
 | [**Problem-Solving-Logic**](https://github.com/BoyidapuMaheshBabu/Problem-Solving-Logic) | Python exercises focused on programming logic and problem solving | Ongoing learning collection |
 
-### Experiments
-
-- [**Gradient-Lab**](https://github.com/BoyidapuMaheshBabu/Gradient-Lab) — exploring a visual gradient-editing product.
-- [**gradient-library**](https://github.com/BoyidapuMaheshBabu/gradient-library) — a reusable gradient collection and related developer resources.
-
 ## 🛠️ Technologies I've Worked With
 
 <p align="left">
