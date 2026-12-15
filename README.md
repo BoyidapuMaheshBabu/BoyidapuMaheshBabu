@@ -6,15 +6,15 @@ I build practical software products and explore how AI can be integrated into re
 
 ## 🧭 Engineering Focus
 
-<h3><img src="./assets/software-engineering.svg" width="36" height="36" alt="Software engineering icon" align="center" /> Software Engineering</h3>
+<h3><img src="./assets/software-engineering.svg" width="26" height="26" align="middle" alt="" />&nbsp;Software Engineering</h3>
 
 Practical application development, programming fundamentals, full-stack development, and product engineering. I focus on understanding how applications are structured, how their parts work together, and how to validate their behavior.
 
-<h3><img src="./assets/applied-ai-engineering.svg" width="36" height="36" alt="Applied AI engineering icon" align="center" /> Applied AI Engineering</h3>
+<h3><img src="./assets/applied-ai-engineering.svg" width="26" height="26" align="middle" alt="" />&nbsp;Applied AI Engineering</h3>
 
 LLM applications, AI agents, agentic workflows, MCP, tool integrations, and model-to-tool interactions. I'm interested in how AI systems can reason, use tools, coordinate tasks, and support reliable software products.
 
-<h3><img src="./assets/engineering-experimentation.svg" width="36" height="36" alt="Engineering experimentation icon" align="center" /> Engineering Experimentation</h3>
+<h3><img src="./assets/engineering-experimentation.svg" width="26" height="26" align="middle" alt="" />&nbsp;Engineering Experimentation</h3>
 
 Researching unfamiliar technologies, experimenting with developer tools, investigating technical problems, implementing solutions, debugging, browser-based testing, and evaluating actual results. I use these experiments to build practical engineering experience.
 
