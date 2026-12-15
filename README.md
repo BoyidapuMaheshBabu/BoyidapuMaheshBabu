@@ -1,19 +1,22 @@
 # Hi, I'm Boyidapu Mahesh Babu 👋
 
-### Diploma CSE Student · Aspiring AI-Native Software Engineer
+### Diploma CSE Student · AI-Native Software Engineering
 
-I enjoy building practical software products, exploring new technologies, and understanding how AI can improve the way software is researched, designed, developed, and tested.
+I build practical software products and explore how AI can be integrated into real software engineering workflows. I learn through hands-on development, technical investigation, debugging, and verification—building understanding by working through unfamiliar engineering problems.
 
-I'm developing as an engineer through hands-on projects: learning concepts when I need them, making technical decisions, reviewing implementation, debugging, and validating the result.
+## 🧭 Engineering Focus
 
-## 💡 Interests
+### Software Engineering
 
-- **AI-native software engineering** — integrating AI into practical software development.
-- **AI agents and LLM applications** — exploring agentic workflows, tools, and model capabilities.
-- **Product engineering** — turning real needs into useful, working applications.
-- **Full-stack development** — understanding frontend, backend, APIs, and data.
-- **Developer tools and automation** — experimenting with ways to improve engineering workflows.
-- **Open source** — learning from and contributing to software built by others.
+Practical application development, programming fundamentals, full-stack development, and product engineering. I focus on understanding how applications are structured, how their parts work together, and how to validate their behavior.
+
+### Applied AI Engineering
+
+LLM applications, AI agents, agentic workflows, MCP, tool integrations, and model-to-tool interactions. I'm interested in how AI systems can reason, use tools, coordinate tasks, and support reliable software products.
+
+### Engineering Experimentation
+
+Researching unfamiliar technologies, experimenting with developer tools, investigating technical problems, implementing solutions, debugging, browser-based testing, and evaluating actual results. I use these experiments to build practical engineering experience.
 
 ## 🚀 Selected Projects
 
@@ -54,7 +57,7 @@ I'm also interested in AI agents, LLM applications, MCP, and tool integrations.
 - Growing from Android application development into full-stack software engineering.
 - Learning backend fundamentals, APIs, databases, data persistence, and end-to-end testing through project work.
 - Exploring AI-native development workflows, agents, and practical LLM applications.
-- Strengthening programming fundamentals through hands-on problem solving.
+- Continuing to strengthen programming fundamentals, including Java, through hands-on problem solving.
 
 ## 🔄 How I Learn and Build
 
