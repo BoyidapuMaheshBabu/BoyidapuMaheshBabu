@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
   <title id="title">Software engineering</title>
   <desc id="desc">A minimal code editor window with code brackets and a cursor.</desc>
   <rect x="12" y="15" width="72" height="62" rx="9" fill="none" stroke="#4285D4" stroke-width="3.5"/>
