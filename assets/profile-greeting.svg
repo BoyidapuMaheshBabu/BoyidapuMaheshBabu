@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Profile greeting</title>
+  <desc id="desc">A clean outline illustration of a hand waving hello.</desc>
+  <path d="M28 49V27c0-4 6-5 7 0l2 17V17c0-5 7-5 8 0l1 27V21c0-5 7-5 8 0l1 25V29c0-5 7-5 8 0v27l6-10c3-5 10-1 7 4L63 76c-4 7-10 10-19 8-8-2-13-9-14-17z" fill="#4285D4" fill-opacity=".08" stroke="#4285D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m16 28-5-5m6 18H9m13-30 2-7" fill="none" stroke="#4285D4" stroke-width="3" stroke-linecap="round"/>
+</svg>
