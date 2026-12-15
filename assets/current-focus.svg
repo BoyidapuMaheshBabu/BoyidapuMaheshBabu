@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Current focus</title>
+  <desc id="desc">A target with a centered focus point.</desc>
+  <circle cx="45" cy="51" r="31" fill="none" stroke="#4285D4" stroke-width="3.5"/>
+  <circle cx="45" cy="51" r="19" fill="none" stroke="#4285D4" stroke-width="3"/>
+  <circle cx="45" cy="51" r="7" fill="#4285D4" fill-opacity=".16" stroke="#4285D4" stroke-width="3"/>
+  <path d="m50 46 26-26m-11 0h11v11" fill="none" stroke="#4285D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
