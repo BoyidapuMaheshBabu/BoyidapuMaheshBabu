@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering focus</title>
+  <desc id="desc">A minimal compass with a directional needle.</desc>
+  <circle cx="48" cy="48" r="34" fill="none" stroke="#4285D4" stroke-width="3.5"/>
+  <circle cx="48" cy="48" r="24" fill="none" stroke="#4285D4" stroke-width="2" opacity=".5"/>
+  <path d="m59 35-7 18-15 8 7-18z" fill="#4285D4" fill-opacity=".16" stroke="#4285D4" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="48" cy="48" r="3.5" fill="#4285D4"/>
+  <path d="M48 8v7m0 66v7M8 48h7m66 0h7" stroke="#4285D4" stroke-width="3" stroke-linecap="round"/>
+</svg>
