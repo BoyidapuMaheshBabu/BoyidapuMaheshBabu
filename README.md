@@ -4,7 +4,7 @@
 
 I build practical software products and explore how AI can be integrated into real software engineering workflows. I learn through hands-on development, technical investigation, debugging, and verification—building understanding by working through unfamiliar engineering problems.
 
-## 🧭 Engineering Focus
+## <img src="./assets/engineering-focus.svg" width="26" height="26" align="middle" alt="" />&nbsp;Engineering Focus
 
 <h3><img src="./assets/software-engineering.svg" width="26" height="26" align="middle" alt="" />&nbsp;Software Engineering</h3>
 
@@ -18,7 +18,7 @@ LLM applications, AI agents, agentic workflows, MCP, tool integrations, and mode
 
 Researching unfamiliar technologies, experimenting with developer tools, investigating technical problems, implementing solutions, debugging, browser-based testing, and evaluating actual results. I use these experiments to build practical engineering experience.
 
-## 🚀 Selected Projects
+## <img src="./assets/selected-projects.svg" width="26" height="26" align="middle" alt="" />&nbsp;Selected Projects
 
 | Project | What it is | Status |
 |---|---|---|
