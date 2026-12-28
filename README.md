@@ -8,12 +8,12 @@ I'm developing as an engineer through hands-on projects: learning concepts when 
 
 ## 💡 Interests
 
-- **AI orchestration and agentic engineering** — working with AI agents as part of software development, shaping their context, tasks, tools, and boundaries.
-- **Python and problem solving** — strengthening Python through practical programming problems and using it as a foundation for agent execution.
-- **LLM integration and tool use** — experimenting with model APIs, tool calling, MCP servers, and connected AI workflows.
-- **AI-assisted product engineering** — turning real requirements into working software by combining product thinking, AI collaboration, and technical decisions.
-- **Practical software development** — building and improving Android and web applications while learning the engineering concepts each project needs.
-- **Developer tools and automation** — exploring coding agents, MCP integrations, and tools that make development workflows more capable.
+- **AI orchestration and agentic engineering** — actively using AI agents in software development workflows, providing project context, defining task scope, and guiding agent execution.
+- **MCP servers and tool integration** — using MCP and connected tools to extend what AI agents can access and do within development workflows.
+- **AI-assisted product engineering** — turning real requirements into working software by directing AI-assisted implementation while keeping product decisions and technical direction intentional.
+- **Python and problem solving** — strengthening Python through practical programming problems and building the foundations for agent execution.
+- **LLM applications and agent workflows** — deepening my understanding of model capabilities, tool calling, and reliable agent-based systems through hands-on work.
+- **Practical software development** — building Android and web applications and learning the engineering concepts required by each project.
 
 ## 🚀 Selected Projects
 
