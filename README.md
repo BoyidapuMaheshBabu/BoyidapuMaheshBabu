@@ -8,12 +8,12 @@ I'm developing as an engineer through hands-on projects: learning concepts when 
 
 ## 💡 Interests
 
-- **AI-native software engineering** — integrating AI into practical software development.
-- **AI agents and LLM applications** — exploring agentic workflows, tools, and model capabilities.
-- **Product engineering** — turning real needs into useful, working applications.
-- **Full-stack development** — understanding frontend, backend, APIs, and data.
-- **Developer tools and automation** — experimenting with ways to improve engineering workflows.
-- **Open source** — learning from and contributing to software built by others.
+- **AI orchestration and agentic engineering** — working with AI agents as part of software development, shaping their context, tasks, tools, and boundaries.
+- **Python and problem solving** — strengthening Python through practical programming problems and using it as a foundation for agent execution.
+- **LLM integration and tool use** — experimenting with model APIs, tool calling, MCP servers, and connected AI workflows.
+- **AI-assisted product engineering** — turning real requirements into working software by combining product thinking, AI collaboration, and technical decisions.
+- **Practical software development** — building and improving Android and web applications while learning the engineering concepts each project needs.
+- **Developer tools and automation** — exploring coding agents, MCP integrations, and tools that make development workflows more capable.
 
 ## 🚀 Selected Projects
 
